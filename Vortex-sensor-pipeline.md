@@ -1,1 +1,2 @@
-``- Run ``lcm-spy
+- Run lcm-spy
+``lcm-spy``
