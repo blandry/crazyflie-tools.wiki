@@ -13,3 +13,12 @@
 - In same terminal, run vortexsensor.py
 
 ``./vortexsensor.py``
+
+
+____
+
+
+Command for convert logs to .mat
+
+``python ~/crazyflie-tools/matlab/sysid/log_to_mat.py -f -l crazyflie_t lcmlog-2015-04-02.00``
+
