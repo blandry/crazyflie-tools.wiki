@@ -4,4 +4,4 @@
 
 - Run vortexsensor.py
 
-``vortexsensor.py``
+``./vortexsensor.py``
