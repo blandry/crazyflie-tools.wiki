@@ -1,7 +1,15 @@
-- Run lcm-spy
+- Make sure to source .bashrc
 
-``lcm-spy``
+``source ~/.bashrc``
 
-- Run vortexsensor.py
+- Check by checking $CLASSPATH (should contain lcm.jar)
+
+``echo $CLASSPATH``
+
+- In same terminal, run lcm-spy
+
+``lcm-spy &``
+
+- In same terminal, run vortexsensor.py
 
 ``./vortexsensor.py``
