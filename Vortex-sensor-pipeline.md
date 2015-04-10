@@ -8,7 +8,7 @@
 
 - Make types
 
-``source ~/.bashrc``
+``./make_types.sh``
 
 - In same terminal, run lcm-spy
 
