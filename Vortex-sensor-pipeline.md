@@ -6,6 +6,10 @@
 
 ``echo $CLASSPATH``
 
+- Make types
+
+``source ~/.bashrc``
+
 - In same terminal, run lcm-spy
 
 ``lcm-spy &``
