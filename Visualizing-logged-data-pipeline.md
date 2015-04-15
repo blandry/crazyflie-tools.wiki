@@ -10,6 +10,6 @@
 ### In terminal
 
 - cd /Users/pflomacpro/crazyflie-tools
-- /Users/pflomacpro/drake-distro4/drake-distro/build/bin/ddConsoleApp -m crazyflieviewer
+- /Users/pflomacpro/drake-distro4/drake-distro/build/bin/ddConsoleApp -m crazyflieviewer &
 
 
