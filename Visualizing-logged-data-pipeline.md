@@ -20,6 +20,8 @@
 
 - cd /Users/pflomacpro/crazyflie-tools/logs/cf2/wind0402
 - lcm-logplayer -s 2 lcmlog-2015-04-02.01
+- or better yet (@andybarry style)
+- lcm-logplayer-gui
 
 That should be it!
 
