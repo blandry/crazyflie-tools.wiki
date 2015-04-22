@@ -22,7 +22,9 @@
 ____
 
 
-Command for convert logs to .mat
+Command for convert logs to .mat.
+
+Run this in the directory of the log file of interest:
 
 ``python ~/crazyflie-tools/matlab/sysid/log_to_mat.py -f -l crazyflie_t lcmlog-2015-04-02.00``
 
