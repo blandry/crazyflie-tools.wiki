@@ -17,6 +17,10 @@ ____
 
 ``./make_types.sh``
 
+Setup p
+
+``sudo python setup.py install``
+
 - In same terminal, run lcm-spy
 
 ``lcm-spy &``
