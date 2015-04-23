@@ -6,7 +6,7 @@
 
 ``echo $CLASSPATH``
 
-- Make types
+- Make types in lcm/
 
 ``./make_types.sh``
 
@@ -18,6 +18,13 @@
 
 ``./vortexsensor.py``
 
+- To log data, just run lcm-logger
+
+``cd /Users/pflomacpro/crazyflie-tools/logs/cf2``
+
+``mkdir *NEWLOGDIR*``
+
+``lcm-logger``
 
 ____
 
