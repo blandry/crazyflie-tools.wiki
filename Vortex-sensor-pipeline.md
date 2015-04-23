@@ -1,7 +1,7 @@
-##PREREQS
+####PREREQS
 
-Install LabJack drivers for U3
-Install LabJackPython
+- Install LabJack drivers for U3
+- Install LabJackPython
 
 ____
 
