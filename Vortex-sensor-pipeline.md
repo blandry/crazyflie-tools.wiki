@@ -1,3 +1,10 @@
+##PREREQS
+
+Install LabJack drivers for U3
+Install LabJackPython
+
+____
+
 - Make sure to source .bashrc
 
 ``source ~/.bashrc``
