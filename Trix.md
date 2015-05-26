@@ -1,0 +1,2 @@
+- Right click on things in drake Director to change color
+- Use F2 to bring up the thing that grabs screen
