@@ -6,6 +6,7 @@
 - Load calibration
 - Select box next to object
 
+
 - Plug ethernet into DRC laptop
 - Run vicon script with correct object name
 - Run lcm-spy to make sure you can see object
