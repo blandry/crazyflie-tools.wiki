@@ -23,7 +23,7 @@
 ### For Drake controllers
 
 - Open Matlab instance
-- addpath_drake in code/drake-distro/drake/
+- addpath_drake in code/drake-distro/drake/ (make sure to do in right spot)
 - addpath_crazyflie in code/crazyflie-tools/
 - runtilqr
 
