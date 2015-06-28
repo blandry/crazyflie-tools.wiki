@@ -1,4 +1,8 @@
-## Checklist
+## Pre-flight checklist
+- Charged batteries
+- Trajectories to run (xtraj & utraj)
+
+## Holodeck Checklist
 
 - Start Vicon (black box in corner)
 - Open Vicon tracker software
