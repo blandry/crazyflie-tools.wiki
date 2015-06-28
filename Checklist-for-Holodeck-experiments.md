@@ -14,10 +14,9 @@
 
 #### Client Laptop
 - password: drc2012
-- `cd ~/code/crazyflie-tools/`
-- `vicon/bin/vicon_lcm_client objectname`
 - Plug ethernet into DRC laptop
-- Run vicon script with correct object name
+- `cd ~/code/crazyflie-tools/`
+- Run vicon script with correct object name `vicon/bin/vicon_lcm_client objectname`
 - Run lcm-spy to make sure you can see object
 - Run simpleclient.py
 
