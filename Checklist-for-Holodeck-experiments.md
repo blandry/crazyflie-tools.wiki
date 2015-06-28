@@ -5,7 +5,6 @@
 ## Holodeck Checklist
 
 #### Vicon
-- password: drc2012
 - Start Vicon (black box in corner)
 - Open Vicon tracker software
 - Load system
@@ -14,6 +13,7 @@
 - Wave it around and verify Vicon tracks it live
 
 #### Client Laptop
+- password: drc2012
 - Plug ethernet into DRC laptop
 - Run vicon script with correct object name
 - Run lcm-spy to make sure you can see object
