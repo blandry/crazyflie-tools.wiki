@@ -14,6 +14,7 @@
 
 #### Client Laptop
 - password: drc2012
+- `cd ~/code/crazyflie-tools/`
 - Plug ethernet into DRC laptop
 - Run vicon script with correct object name
 - Run lcm-spy to make sure you can see object
