@@ -5,6 +5,7 @@
 ## Holodeck Checklist
 
 #### Vicon
+- password: drc2012
 - Start Vicon (black box in corner)
 - Open Vicon tracker software
 - Load system
