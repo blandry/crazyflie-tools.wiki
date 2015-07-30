@@ -1,4 +1,9 @@
 ## Pre-flight checklist
+- Flash firmware if needed:
+```
+cd crazyflie-firmware-2
+make cload
+```
 - Charged batteries
 - Trajectories to run (xtraj & utraj)
 
