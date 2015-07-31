@@ -25,14 +25,24 @@ make cload
 - Run lcm-spy to make sure you can see object
 - Run simpleclient.py
 
+
 ### For Drake controllers
 
 - Open Matlab instance
 - addpath_drake in code/drake-distro/drake/ (make sure to do in right spot)
 - addpath_crazyflie in code/crazyflie-tools/
+```
+$ cd /home/drc/code/drake-distro/drake/pod-build/bin
+$ ./drake_viewer
+```
+
+
+Then
+
 - runtilqr
 
 or
+
 - create an xtraj and utraj
 - runtvlqr
 - ./simpleclient
