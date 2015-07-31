@@ -14,10 +14,11 @@ make cload
 - Open Vicon tracker software
 - Load system
 - Load calibration
-- Select box next to object
+- Select box next to objet
 - Wave it around and verify Vicon tracks it live
 
 #### Client Laptop
+-  cmake .. -DCMAKE_CXX_COMPILER=g++-4.8
 - password: drc2012
 - Plug ethernet into DRC laptop
 - `cd ~/code/crazyflie-tools/`
