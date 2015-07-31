@@ -24,6 +24,7 @@ make cload
 - `cd ~/code/crazyflie-tools/`
 - Run vicon script with correct object name `vicon/bin/vicon_lcm_client objectname`
 - Run lcm-spy to make sure you can see object
+- Edit simpleclient to have the correnct vicon object name
 - Run simpleclient.py
 
 
