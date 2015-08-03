@@ -12,9 +12,9 @@ make cload
 #### Vicon
 - Start Vicon (black box in corner)
 - Open Vicon tracker software
-- Load system
-- Load calibration
-- Select box next to objet
+- Load system (DRL)
+- Load calibration (DRL/cchoi 7/24)
+- Select box next to object
 - Wave it around and verify Vicon tracks it live
 
 #### Client Laptop
