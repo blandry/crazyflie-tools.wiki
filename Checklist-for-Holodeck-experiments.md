@@ -24,7 +24,8 @@ make cload
 - `cd ~/code/crazyflie-tools/`
 - Run vicon script with correct object name `vicon/bin/vicon_lcm_client objectname`
 - Run lcm-spy to make sure you can see object
-- Edit simpleclient to have the correct vicon object name
+- Edit estimation/__init__.py to have the correct vicon object name
+- Edit controller.py for XHAT_START and XHAT_DESIRED
 - Run simpleclient.py
 
 
