@@ -55,3 +55,7 @@ or
 - play to start
 - also make sure to change xhat desired in controller.py
 
+
+In Nose
+
+bin/vicon_lcm_client crazyflie2_2 192.168.10.1
