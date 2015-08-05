@@ -59,3 +59,6 @@ or
 In Nose
 
 bin/vicon_lcm_client crazyflie2_2 192.168.10.1
+
+PYTHONPATH=/home/drc/code/crazyflie-tools/crazyflie-clients-python/lib/:$PYTHONPATH ./simpleclient.py
+
