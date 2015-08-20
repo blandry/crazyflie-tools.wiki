@@ -26,12 +26,12 @@ make cload
 - Run lcm-spy to make sure you can see object
 - Edit estimation/__init__.py to have the correct vicon object name
 - Edit controller.py for XHAT_START and XHAT_DESIRED
-- Run simpleclient.py
+- Run simpleclient.py `runsimpleclient` alias on DRC laptop
 
 
 ### For Drake controllers
 
-- /home/drc/code/drake-distro/drake/pod-build/bin/drake_viewer
+- /home/drc/code/drake-distro/drake/pod-build/bin/drake_viewer `drakeviewer` alias on DRC laptop
 - Open Matlab instance
 - addpath_drake in code/drake-distro/drake/ (make sure to do in right spot)
 - addpath_crazyflie in code/crazyflie-tools/
